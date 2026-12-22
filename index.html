@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PanzerCraft - Press Kit</title>
+<meta name="description" content="Press kit for PanzerCraft, a top-down tank roguelite by Doom Weasel.">
+<style>
+  :root {
+    --bg: #0c111b;
+    --panel: #151b26;
+    --line: #2a3344;
+    --text: #d9dee8;
+    --muted: #8e99ad;
+    --gold: #e2b64a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--gold); }
+  .wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px 80px;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 40px;
+  }
+  header.top {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 16px 24px;
+  }
+  header.top img {
+    max-width: 420px;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+    display: block;
+  }
+  header.top p { color: var(--muted); margin: 12px 0 0; }
+  nav {
+    position: sticky;
+    top: 16px;
+    align-self: start;
+    border-left: 2px solid var(--line);
+    padding-left: 16px;
+  }
+  nav a {
+    display: block;
+    padding: 4px 0;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  nav a:hover { color: var(--gold); }
+  section { padding-top: 8px; margin-bottom: 44px; }
+  h2 {
+    font-size: 15px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 8px;
+    margin: 0 0 16px;
+  }
+  dl { display: grid; grid-template-columns: 150px 1fr; gap: 6px 16px; margin: 0; }
+  dt { color: var(--muted); }
+  dd { margin: 0; }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin-bottom: 6px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 12px;
+  }
+  .slot {
+    aspect-ratio: 16 / 9;
+    background: var(--panel);
+    border: 1px dashed var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .slot.video { max-width: 720px; }
+  .video { max-width: 720px; aspect-ratio: 16 / 9; }
+  .video iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .shot { margin: 0; }
+  .shot a { display: block; border: 1px solid var(--line); }
+  .shot a:hover { border-color: var(--gold); }
+  .shot img { display: block; width: 100%; height: auto; }
+  .shot figcaption { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .art a { aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; background: var(--panel); padding: 8px; }
+  .art img { width: auto; max-width: 100%; max-height: 100%; }
+  .art.pixel img { image-rendering: pixelated; }
+  .download { margin-top: 14px; }
+  footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 16px 40px;
+    color: var(--muted);
+    font-size: 14px;
+    border-top: 1px solid var(--line);
+  }
+  @media (max-width: 760px) {
+    .wrap { grid-template-columns: 1fr; gap: 16px; }
+    nav { position: static; border-left: 0; padding-left: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+    dl { grid-template-columns: 1fr; }
+    dt { margin-top: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Sections follow the presskit() order: factsheet, description, features, videos, images, logo, team, credits, permission, contact. -->
+
+<header class="top">
+  <img src="images/logo.png" alt="PanzerCraft">
+  <p>Press kit · Doom Weasel · last updated December 22, 2026</p>
+</header>
+
+<div class="wrap">
+
+<nav>
+  <a href="#factsheet">Factsheet</a>
+  <a href="#description">Description</a>
+  <a href="#features">Features</a>
+  <a href="#videos">Videos</a>
+  <a href="#images">Images</a>
+  <a href="#logo">Logo &amp; key art</a>
+  <a href="#team">Team</a>
+  <a href="#credits">Credits &amp; AI</a>
+  <a href="#permission">Permission</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="factsheet">
+  <h2>Factsheet</h2>
+  <dl>
+    <dt>Game</dt><dd>PanzerCraft</dd>
+    <dt>Developer</dt><dd>Doom Weasel (Poland). Two developers and an artist.</dd>
+    <dt>Publisher</dt><dd>Self-published</dd>
+    <dt>Genre</dt><dd>Top-down action roguelite</dd>
+    <dt>Platforms</dt><dd>PC: Windows, macOS, Linux (Steam)</dd>
+    <dt>Release</dt><dd>To be announced</dd>
+    <dt>Price</dt><dd>To be announced</dd>
+    <dt>Players</dt><dd>Single-player</dd>
+    <dt>Languages</dt><dd>English</dd>
+    <dt>Engine</dt><dd>Godot</dd>
+    <dt>Steam</dt><dd>Store page in preparation</dd>
+    <dt>Playable teaser</dt><dd><a href="https://doomweaselgames.itch.io/panzercraft-playable-teaser">doomweaselgames.itch.io/panzercraft-playable-teaser</a> (free, in the browser)</dd>
+    <dt>Social</dt><dd><a href="https://www.youtube.com/@DoomWeaselGames">YouTube</a> · <a href="https://www.instagram.com/doomweaselgames/">Instagram</a> · <a href="https://discord.com/invite/WCp2fRKPM2">Discord</a></dd>
+    <dt>Press contact</dt><dd><a href="mailto:DoomWeaselGames@proton.me">DoomWeaselGames@proton.me</a></dd>
+  </dl>
+</section>
+
+<section id="description">
+  <h2>Description</h2>
+  <p><strong>Drive a steam-powered tank through hordes of ghouls and undead samurai. Bolt guns onto six mounts, merge them into stronger ones, and fit relics onto a puzzle board to give those guns new powers.</strong></p>
+  <p>PanzerCraft is a top-down tank roguelite: half horde shooter, half build puzzle. Your hull drives one way while your turret fires another, and the guns you bolt on pick their own targets. Between fights you rebuild the machine in the hangar, then roll out again along a branching road of battles, elites, events and special operations.</p>
+  <p>Each tank fights its own way. The Steam Tank builds pressure and rams through the crowd at Full Steam. Hellborn sets the horde on fire and sends a phoenix through it. The Steel Duchess carries the heaviest armor and answers with Cannon Rain. More tanks are on the way.</p>
+</section>
+
+<section id="features">
+  <h2>Features</h2>
+  <ul>
+    <li><strong>A tank, not a character.</strong> Hull and turret move apart. Run over whatever gets too close.</li>
+    <li><strong>Six weapon mounts.</strong> Buy guns in the hangar and merge two of a kind into a stronger one.</li>
+    <li><strong>The Reliquary.</strong> Relics are puzzle pieces: cover enough cells of a gun's color and that gun gains a new power.</li>
+    <li><strong>Tanks with their own kits.</strong> Each has its own main gun, special ability and upgrade cards that change how they work.</li>
+    <li><strong>A branching road.</strong> Battles, elites, camps, events and special operations, with a boss at the end.</li>
+    <li><strong>Haunted enemies.</strong> Ghouls, undead samurai and possessed objects, from an iron kettle to a giant lantern.</li>
+  </ul>
+</section>
+
+<section id="videos">
+  <h2>Videos</h2>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/oEKeFiuOk2s" title="PanzerCraft - Official Gameplay Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+  <p>Gameplay trailer (1:02): <a href="https://youtu.be/oEKeFiuOk2s">youtu.be/oEKeFiuOk2s</a></p>
+  <p class="download"><a href="video/PanzerCraft_Gameplay_Trailer_1080p60.mp4">Download the trailer (MP4, 1920×1080, 60 fps, 71 MB)</a></p>
+  <p>Earlier footage: <a href="https://www.youtube.com/watch?v=i5R90ypT9go">Pre-alpha gameplay overview</a> (November 2026).</p>
+</section>
+
+<section id="images">
+  <h2>Images</h2>
+  <div class="grid">
+    <figure class="shot"><a href="images/screenshots/01_battle_steam_tank_guns.png"><img src="images/screenshots/thumbs/01_battle_steam_tank_guns.jpg" alt="Steam Tank: guns against the horde" width="640" height="360" loading="lazy"></a><figcaption>Steam Tank: guns against the horde</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/02_battle_steam_tank_full_steam.png"><img src="images/screenshots/thumbs/02_battle_steam_tank_full_steam.jpg" alt="Steam Tank at Full Steam" width="640" height="360" loading="lazy"></a><figcaption>Steam Tank at Full Steam</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/03_battle_hellborn_phoenix.png"><img src="images/screenshots/thumbs/03_battle_hellborn_phoenix.jpg" alt="Hellborn and its phoenix" width="640" height="360" loading="lazy"></a><figcaption>Hellborn and its phoenix</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/04_battle_steel_duchess.png"><img src="images/screenshots/thumbs/04_battle_steel_duchess.jpg" alt="Steel Duchess in the horde" width="640" height="360" loading="lazy"></a><figcaption>Steel Duchess in the horde</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/05_elite_tetsubin_fiend.png"><img src="images/screenshots/thumbs/05_elite_tetsubin_fiend.jpg" alt="Elite: Tetsubin Fiend" width="640" height="360" loading="lazy"></a><figcaption>Elite: Tetsubin Fiend</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/06_boss_kageyori.png"><img src="images/screenshots/thumbs/06_boss_kageyori.jpg" alt="Boss: Kageyori" width="640" height="360" loading="lazy"></a><figcaption>Boss: Kageyori</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/07_special_operation_signals.png"><img src="images/screenshots/thumbs/07_special_operation_signals.jpg" alt="Special operation: Signals" width="640" height="360" loading="lazy"></a><figcaption>Special operation: Signals</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/08_hangar_reliquary.png"><img src="images/screenshots/thumbs/08_hangar_reliquary.jpg" alt="Hangar and the Reliquary" width="640" height="360" loading="lazy"></a><figcaption>Hangar and the Reliquary</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/09_campaign_map.png"><img src="images/screenshots/thumbs/09_campaign_map.jpg" alt="Campaign map" width="640" height="360" loading="lazy"></a><figcaption>Campaign map</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/10_event_cold_forge.png"><img src="images/screenshots/thumbs/10_event_cold_forge.jpg" alt="Event: The Cold Forge" width="640" height="360" loading="lazy"></a><figcaption>Event: The Cold Forge</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/11_event_ahead_of_schedule.png"><img src="images/screenshots/thumbs/11_event_ahead_of_schedule.jpg" alt="Event: Ahead of Schedule" width="640" height="360" loading="lazy"></a><figcaption>Event: Ahead of Schedule</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/12_level_up_phoenix_talons.png"><img src="images/screenshots/thumbs/12_level_up_phoenix_talons.jpg" alt="Level-up: Phoenix Talons" width="640" height="360" loading="lazy"></a><figcaption>Level-up: Phoenix Talons</figcaption></figure>
+    <figure class="shot"><a href="images/screenshots/13_boss_briefing.png"><img src="images/screenshots/thumbs/13_boss_briefing.jpg" alt="Boss briefing" width="640" height="360" loading="lazy"></a><figcaption>Boss briefing</figcaption></figure>
+  </div>
+  <p class="download">Click a picture for the full PNG (1920×1080). <a href="images/panzercraft_screenshots.zip">Download all 13 screenshots (zip, 11 MB)</a></p>
+</section>
+
+<section id="logo">
+  <h2>Logo &amp; key art</h2>
+  <div class="grid">
+    <figure class="shot art pixel"><a href="images/logo/panzercraft_logo.png"><img src="images/logo/panzercraft_logo.png" alt="Game logo, transparent PNG (2016×560)" loading="lazy"></a><figcaption>Game logo, transparent PNG (2016×560)</figcaption></figure>
+    <figure class="shot art"><a href="images/logo/doom_weasel_logo.png"><img src="images/thumbs/doom_weasel_logo.jpg" alt="Studio logo, on black (1705×572)" loading="lazy"></a><figcaption>Studio logo, on black (1705×572)</figcaption></figure>
+    <figure class="shot art"><a href="images/keyart/panzercraft_keyart_1232x706.png"><img src="images/thumbs/panzercraft_keyart_1232x706.jpg" alt="Key art with logo (1232×706)" loading="lazy"></a><figcaption>Key art with logo (1232×706)</figcaption></figure>
+    <figure class="shot art"><a href="images/keyart/panzercraft_keyart_920x430.png"><img src="images/thumbs/panzercraft_keyart_920x430.jpg" alt="Key art with logo, wide (920×430)" loading="lazy"></a><figcaption>Key art with logo, wide (920×430)</figcaption></figure>
+    <figure class="shot art"><a href="images/keyart/panzercraft_keyart_vertical_748x896.png"><img src="images/thumbs/panzercraft_keyart_vertical_748x896.jpg" alt="Key art with logo, vertical (748×896)" loading="lazy"></a><figcaption>Key art with logo, vertical (748×896)</figcaption></figure>
+    <figure class="shot art"><a href="images/keyart/panzercraft_banner_462x174.png"><img src="images/thumbs/panzercraft_banner_462x174.jpg" alt="Banner (462×174)" loading="lazy"></a><figcaption>Banner (462×174)</figcaption></figure>
+  </div>
+  <p class="download">Click a picture for the full PNG. <a href="images/panzercraft_logo_keyart.zip">Download logos and key art (zip, 3 MB)</a></p>
+</section>
+
+<section id="team">
+  <h2>Team</h2>
+  <p>Doom Weasel is a small studio from Poland: two developers, one artist and a dog. PanzerCraft is our first game.</p>
+  <ul>
+    <li>Adrian Sawicki, programmer</li>
+    <li>Bartosz Dąbrowski, programmer</li>
+    <li>Maciek Dąbrowski, artist</li>
+  </ul>
+</section>
+
+<section id="credits">
+  <h2>Credits &amp; AI</h2>
+  <p>Tanks, weapons and most enemies are pixel art made by our team. Some visual assets, primarily illustrations and icons, are created using an AI-assisted workflow based on our artist’s original artwork and further refined by our team.</p>
+  <p>AI tools assist with writing and debugging code. All game design, mechanics and final implementation are directed, tested and reviewed by our programmers.</p>
+  <p>Music is licensed from Dark Fantasy Studio. Sound effects are either CC0-licensed or produced in-house.</p>
+</section>
+
+<section id="permission">
+  <h2>Permission</h2>
+  <p>You may use everything on this page in coverage of PanzerCraft. You may record, stream and monetize videos of the game.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Press and festivals: <a href="mailto:DoomWeaselGames@proton.me">DoomWeaselGames@proton.me</a></p>
+</section>
+
+</main>
+</div>
+
+<footer>PanzerCraft © Doom Weasel.</footer>
+
+</body>
+</html>
